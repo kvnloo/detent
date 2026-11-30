@@ -47,6 +47,7 @@ class Prefs(ctx: Context) {
         putBoolean("done", true)
         putInt("layout", cfg.layout)
         putInt("theme", cfg.theme)
+        putString("themeName", THEME_NAMES.getOrNull(cfg.theme))
         putString("side", if (cfg.side == Side.Left) "left" else "right")
         putStringSet("apps", HashSet(keys))
         putInt("pos", 0)
